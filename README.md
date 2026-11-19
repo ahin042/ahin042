@@ -4,8 +4,8 @@ public class ShowInfo {
         BackendDeveloper ahin = BackendDeveloper.builder()
                 .name("ahin")
                 .school("Daegu Software Meister High School")
-                .techStack(List.of("Java", "Spring Boot", "Python"))
-                .tools(List.of("Git", "GitHub", "IntelliJ IDEA", "PyCharm", "Figma", "Expo GO"))
+                .techStack(List.of("Java", "Python", "Spring Boot"))
+                .tools(List.of("Git", "GitHub", "Jetbrains", "VSC", "Figma", "Notion"))
                 .build();
         ahin.run();
     }
