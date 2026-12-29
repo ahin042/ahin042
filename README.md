@@ -38,4 +38,3 @@ I am currently attending Daegu Software Meister High School.
 - **LinkedIn**: [in/ahin100422](https://www.linkedin.com/in/ahin100422)
 - **Velog**: [@axhn](https://velog.io/@axhn/posts)
 - **Instagram**: [@axhn_4](https://www.instagram.com/axhn_4)
-- **Discord**: axhn_4
