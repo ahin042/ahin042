@@ -9,7 +9,7 @@ I am currently attending Daegu Software Meister High School.
 - **Languages**: Java, Python, Kotlin
 - **Framework**: Spring Boot
 - **Tools**: Git, GitHub, JetBrains IDEs, VS Code, Figma, Notion
-- **AI**: Claude Code, Codex
+- **AI**: Claude Code, Codex, Manus Studio
 
 ### Projects
 
