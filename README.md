@@ -13,7 +13,7 @@ I am currently attending Daegu Software Meister High School.
 
 ### Projects
 
-- [Refit]([https://github.com/DgswTeamOption/Refit_Server](https://github.com/DgswTeamOption)): A service for academies to manage absences and makeup classes (team project)
+- [Refit](https://github.com/DgswTeamOption): A service for academies to manage absences and makeup classes (team project)
 - [MediFlow](https://github.com/MergeConflict-dgsw/MediFlow_app): An AI service that helps people understand and manage their medical information (team project)
 - [Microstructure Hardness Prediction](https://github.com/ahin042/DACON_micro_prop): An AI model that predicts material hardness from synthetic microstructure images (DACON competition)
 
