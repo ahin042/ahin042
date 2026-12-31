@@ -33,6 +33,8 @@ I am currently attending Daegu Software Meister High School.
 - [flipjack](https://github.com/kamranzafar/flipjack): Added missing Javadoc ([#32](https://github.com/kamranzafar/flipjack/pull/32))
 - [VulnerableApp](https://github.com/SasanLabs/VulnerableApp): Improved the contribution docs ([#940](https://github.com/SasanLabs/VulnerableApp/pull/940), [#941](https://github.com/SasanLabs/VulnerableApp/pull/941))
 - [spring-transactional-inbox](https://github.com/dmitriy-iliyov/spring-transactional-inbox): Updated dependencies ([#27](https://github.com/dmitriy-iliyov/spring-transactional-inbox/pull/27), [#28](https://github.com/dmitriy-iliyov/spring-transactional-inbox/pull/28))
+- [Apache Fesod](https://github.com/apache/fesod): Adding a built-in `Locale` converter ([#1417](https://github.com/apache/fesod/pull/1417), in review)
+- [RunCat Runner Gallery](https://github.com/runcat-dev/RunnerGallery): Adding a baby seal runner ([#183](https://github.com/runcat-dev/RunnerGallery/pull/183), in review)
 
 ### Contact
 
