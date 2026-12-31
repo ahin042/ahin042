@@ -7,13 +7,14 @@ I am currently attending Daegu Software Meister High School.
 ### Skills
 
 - **Main Languages**: Java, Python, Kotlin
+- 
 - **Framework**: Spring Boot
 - **Tools**: Git, GitHub, JetBrains IDEs, VS Code, Figma, Notion
 - **AI**: Claude Code, Codex, Manus Studio
 
 ### Projects
 
-- [Toggle](https://github.com/teamtoggle): Club Education Management Platform
+- [Toggle](https://github.com/teamtoggle): A club Education Management Platform
 - [Refit](https://github.com/DgswTeamOption): A service for academies to manage absences and makeup classes (team project)
 - [MediFlow](https://github.com/MergeConflict-dgsw/MediFlow_app): An AI service that helps people understand and manage their medical information (team project)
 - [Microstructure Hardness Prediction](https://github.com/ahin042/DACON_micro_prop): An AI model that predicts material hardness from synthetic microstructure images (DACON competition)
