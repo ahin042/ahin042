@@ -7,7 +7,7 @@ I am currently attending Daegu Software Meister High School.
 ### Skills
 
 - **Main Languages**: Java, Python, Kotlin
-- **Other Languages**: TypeScript, JavaScript
+- **Other Languages**: JavaScript, TypeScript, Swift, C
 - **Framework**: Spring Boot
 - **Tools**: Git, GitHub, JetBrains IDEs, VS Code, Figma, Notion
 - **AI**: Claude Code, Codex, Manus Studio, Ollama, Manifest
